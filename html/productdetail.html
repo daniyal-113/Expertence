@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products-Grubfurn</title>
+  <!-- favicon  -->
+  <link rel="shortcut icon" href="assets/images/logo/footer-logo.svg" type="image/x-icon">
+  <!-- faremwork of css -->
+  <link rel="stylesheet" href="assets/css/bootstrap-lib/bootstrap.min.css">
+  <!-- style sheet of css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Responsive sheet of css -->
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <!-- fonts awsome icon link  -->
+  <link rel="stylesheet" href="assets/font-awesome-lib/icon/all.min.css">
+  <!-- slick-slider link css -->
+  <link rel="stylesheet" href="assets/css/slick.min.css">
+  <!-- animation of css -->
+  <link rel="stylesheet" href="assets/css/aos.css">
+</head>
+
+<body>
+
+  <div class="site-wrapper">
+    <!-- ======== 1.0. Header Section ======== -->
+    <header>
+      <nav class="container navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <!-- site logo -->
+          <div data-aos="fade-down" data-aos-duration="1000">
+            <a class="nav-logo p-0" href="index.html">
+              <figure>
+                <img src="assets/images/logo/header-logo.svg" alt="logo">
+              </figure>
+            </a>
+          </div>
+          <div class="collapse navbar-collapse m-auto" id="navbarSupportedContent" data-aos="fade-down"
+            data-aos-duration="1000">
+            <ul
+              class="navbar-nav d-flex justify-content-center align-items-center gap-lg-4 gap-md-2 gap-sm-2 gap-2 mb-2 mb-lg-0 flex-grow-1">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="dropdown-item active" href="productdetail.html">Products</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+              <li class="dropdown">
+                <a class="nav-link" href="#">Pages <i class="fa-sharp fa-solid fa-sort-down"></i></a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="team.html">Our Team</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="blogdetail.html">Blog Details</a></li>
+                  <li><a class="dropdown-item" href="testimonial.html">Testimonial</a></li>
+                  <li><a class="dropdown-item" href="faqs.html">FAQS</a></li>
+                  <li><a class="dropdown-item" href="404.html">404</a></li>
+                  <li><a class="dropdown-item" href="coming.html">Coming Soon</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="IconModal d-flex flex-row-reverse align-items-center gap-0 gap-sm-1">
+            <a href="#" class="icon-link" aria-label="Aside Navigation" data-aos="fade-down" data-aos-duration="1000">
+              <i class="fa-solid fa-bars open-aside" onclick="open_aside()"></i>
+            </a>
+            <a class="icon-link" href="#" aria-label="User Account" data-aos="fade-down" data-aos-duration="1000">
+              <i class="fa-solid fa-user"></i>
+            </a>
+            <div>
+              <div data-aos="fade-down" data-aos-duration="1000">
+                <a class="icon-link position-relative" href="#" aria-label="Add to Cart" id="cart-btn"
+                  onclick="toggleCart(); return false;">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                  <span class="cart-count position-absolute translate-middle badge rounded-pill">0</span>
+                </a>
+              </div>
+              <div id="cart-sidebar" class="cart-sidebar">
+                <div class="cart-header d-flex justify-content-between align-items-center p-3">
+                  <h3>Cart</h3>
+                  <button id="close-cart" class="fa-solid fa-xmark" onclick="toggleCart()"
+                    aria-label="Close Cart"></button>
+                </div>
+                <div class="cart-content py-3">
+                  <p>Your cart is empty.</p>
+                </div>
+              </div>
+            </div>
+            <div id="overlay" class="overlay"></div>
+          </div>
+        </div>
+      </nav>
+      <!--===== aside navigation slidebar =====-->
+      <aside>
+        <div id="mySidenav" class="right-sidbar">
+          <div class="side-nav-logo d-flex justify-content-between align-items-center ps-2 pe-1 nav-logo">
+            <figure class="navbar-brand">
+              <a href="index.html"><img src="assets/images/logo/footer-logo.svg" alt="img"></a>
+            </figure>
+            <button class="fa-solid fa-xmark" onclick="close_aside()" aria-label="Toggle Button"> </button>
+          </div>
+          <ul>
+            <li class="nav-item">
+              <a aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="active" href="productdetail.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item pt-0">
+              <div class="d-flex align-items-center justify-content-between " id="slid-btn">
+                <button class="a-slid page-btn">Pages</button>
+                <i class="fa-solid fa-caret-down pe-2"></i>
+              </div>
+              <ul id="slid-drop">
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="blogdetail.html">Blogs Detail</a></li>
+                <li><a href="testimonial.html">Testimonial</a></li>
+                <li><a href="faqs.html">FAQS</a></li>
+                <li><a href="404.html">404</a></li>
+                <li><a href="coming.html">Coming Soon</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </header>
+    <!-- ======== End of 1.0. Header ========  -->
+    <!-- ========  1.1. Hero Section ========  -->
+    <section class="Hero">
+      <div class="container">
+        <div class="text-center" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="500">
+          <h1>Product Detail</h1>
+        </div>
+      </div>
+    </section>
+    <!-- ======== End of 1.1. Hero ========  -->
+    <!-- ======== 2.1. ProductDetails Section ========  -->
+    <section class="ProductDetail">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 col-md-12">
+            <figure class="h-100 w-100">
+              <img src="assets/images/products/Orange-sofa-display.webp" alt="Family-sitting-on-gray-sofa"
+                class="w-100">
+            </figure>
+          </div>
+          <div class="col-lg-6 col-md-12">
+            <div class="d-flex flex-column justify-content-center gap-2 gap-md-3 h-100" data-aos="zoom-in"
+              data-aos-duration="1000" data-aos-delay="100">
+              <div class="d-flex flex-column gap-md-3 gap-2">
+                <h3>Elegance Lounger</h3>
+                <div data-aos="zoom-out" data-aos-duration="1000" data-aos-delay="500">
+                  <h2>$200</h2>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse
+                  lectus
+                  tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. </p>
+              </div>
+              <div class="d-flex align-items-center gap-2 gap-md-4 border-0">
+                <div class="spinner h-100" data-trigger="spinner">
+                  <div class="custom-number-input position-relative d-inline-block h-100">
+                    <input type="number" value="1" min="1" max="100" step="1" aria-label="Quantity" name="quantity" />
+                    <div class="custom-spin-buttons d-flex position-absolute flex-column justify-content-center">
+                      <button type="button" class="spin-up" aria-label="Increase Quantity">▲</button>
+                      <button type="button" class="spin-down" aria-label="Decrease Quantity">▼</button>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <a href="shop.html" class="hover1">Add to Cart</a>
+                </div>
+              </div>
+              <div class="d-flex mt-md-3 mt-0 gap-md-3 gap-1 flex-md-row flex-column">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="fa-solid fa-truck-fast"></i>
+                  <h6>Free shipping on every purchase above $60</h6>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <i class="fa-solid fa-arrow-turn-down"></i>
+                  <h6>Return within 30 days</h6>
+                </div>
+              </div>
+              <div class="d-flex align-items-md-center align-items-start gap-md-3 gap-2 flex-md-row flex-column">
+                <h5>Share This Item:</h5>
+                <div class="d-flex gap-2">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="X-Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== End of 2.1. Product Detail ========  -->
+    <!-- ======== 2.2. Description Section ========  -->
+    <section class="Description">
+      <div class="container">
+        <div>
+          <div class="d-flex p-0">
+            <button class="tablink d-flex justify-content-center p-3 ml-0"
+              onclick="openTab(event, 'Description')">Description</button>
+            <button class="tablink d-flex justify-content-center p-3 mr-0"
+              onclick="openTab(event, 'Reviews')">Reviews</button>
+          </div>
+          <div class="p-4">
+            <div id="Description" class="border-0 tabcontent">
+              <h4>Description</h4>
+              <p class="my-md-4 mb-2">Lorem ipsum dolor sit amet consectetur. A in rhoncus aliquet gravida.
+                Pharetra egestas
+                porttitor elementum augue. Interdum arcu pellentesque neque sodales hendrerit. Orci
+                fermentum in cras quis velit non. Massa enim sed lectus id morbi tellus lacus neque
+                dignissim. Ut nulla sapien sollicitudin tellus odio cursus massa sit eu.
+              </p>
+              <p class="my-md-4 mb-2">
+                Ac ut dui quis donec vitae at feugiat. Diam sed cras sapien nibh egestas pellentesque
+                lacinia. Vestibulum justo mi nunc non aliquam convallis accumsan molestie mus. Praesent
+                aenean egestas ut tincidunt. Libero enim ridiculus mi duis sit velit pretium. Pulvinar
+                dictum venenatis semper non ipsum massa proin. Sed duis eu amet semper neque in
+                dignissim
+                leo duis. Nunc risus hendrerit lobortis quam orci rutrum accumsan sit velit. Augue lacus
+                pretium ut tellus nunc congue. Eu risus mauris ac pretium dignissim eu. Viverra at sit
+                cursus posuere sed eget semper sed. Nullam integer suspendisse sed vestibulum
+                sollicitudin
+                volutpat faucibus hac tincidunt. Ante at sociis urna lectus. Faucibus quisque adipiscing
+                vitae nibh venenatis habitasse cursus adipiscing.
+              </p>
+              <p class="my-md-4 mb-2">
+                Mauris hendrerit vel at augue duis ac pretium. Tellus odio risus phasellus lorem amet.
+                Aliquam non nibh nam eget. Vel amet accumsan fringilla ac at. At elementum adipiscing
+                pellentesque aenean rutrum euismod bibendum diam. Quis purus fames sapien non. Nulla
+                quis in
+                vitae at pellentesque neque. Amet pulvinar pulvinar phasellus interdum lacus arcu.
+                Bibendum
+                posuere leo at enim aliquet euismod blandit. Egestas quis integer diam libero arcu
+                rhoncus
+                integer magnis. Enim condimentum tellus enim et. Id aenean pharetra consequat vestibulum
+                mauris. Risus in libero mattis nisi arcu sagittis. Pulvinar tellus mauris a enim elit id
+                ultrices interdum.
+              </p>
+              <p class="my-md-4 mb-2">
+                Nunc vulputate egestas tristique facilisis dui. Pellentesque ultrices etiam ac in
+                consectetur aenean nullam. Elementum duis elementum ac scelerisque morbi. Mollis orci
+                pharetra tempor leo maecenas. Ut id vitae aliquam dignissim sagittis. Pellentesque
+                posuere
+                senectus eget sit.</p>
+            </div>
+            <div id="Reviews" class="tabcontent">
+              <h4>Reviews</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== End of 2.2. Description ========  -->
+    <!-- ======== 1.4. Elevating Section ======== -->
+    <section class="Elevating">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-2 col-md-12">
+            <div class="d-flex flex-lg-column flex-row  justify-content-between gap-3 flex-wrap flex-md-nowrap">
+              <div class="d-flex flex-column align-items-center justify-content-center text-center gap-3"
+                data-aos="zoom-out" data-aos-duration="1000">
+                <figure>
+                  <img src="assets/images/icon/Plush-Cushioning-min.webp" alt="Plush-Cushioning">
+                </figure>
+                <h6>Plush Cushioning</h6>
+              </div>
+              <div class="d-flex flex-column align-items-center justify-content-center text-center gap-3"
+                data-aos="zoom-out" data-aos-duration="1000">
+                <figure>
+                  <img src="assets/images/icon/Modern-Style-min.webp" alt="Premium-Fabric">
+                </figure>
+                <h6>Premium Fabric</h6>
+              </div>
+              <div class="d-flex flex-column align-items-center justify-content-center text-center gap-3"
+                data-aos="zoom-out" data-aos-duration="1000">
+                <figure>
+                  <img src="assets/images/icon/Premium-Warranty-min.webp" alt="Modern-Style">
+                </figure>
+                <h6>Modern Style</h6>
+              </div>
+              <div class="d-flex flex-column align-items-center justify-content-center text-center gap-3"
+                data-aos="zoom-out" data-aos-duration="1000">
+                <figure>
+                  <img src="assets/images/icon/Premium-Fabric-min.webp" alt="Premium-Warranty">
+                </figure>
+                <h6>Premium Warranty</h6>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 col-md-6 col-sm-12">
+            <div class="d-flex align-items-center justify-content-center h-100 w-100">
+              <figure class="h-100 w-100">
+                <img src="assets/images/index/Elevating-family.webp" class="w-100 h-100" alt="Elevating-family">
+              </figure>
+            </div>
+          </div>
+          <div class="col-lg-5 col-md-6 col-sm-12" data-aos="fade-down" data-aos-duration="1000">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center align-items-md-start text-center text-md-start h-100 gap-2 gap-lg-4">
+              <h2>Elevating Your <span>Space & Comfort</span></h2>
+              <p>Lorem ipsum dolor sit amet consectetur. Fringilla at aliquam aliquet at ac.
+                Adipiscing molestie arcu
+                augue mus. Faucibus praesent consectetur porta interdum velit nisi mauris. Feugiat
+                sollicitudin sit
+                quisque odio.</p>
+              <div>
+                <a href="shop.html" class="hover2">Buy now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== End of 1.4. Elevating ========  -->
+    <!-- ======== 1.16. Footer Section ======== -->
+    <footer>
+      <div class="container">
+        <div class="row" data-aos="fade-down" data-aos-duration="1000">
+          <div class="col-lg-5">
+            <div>
+              <figure class="d-flex align-items-center flex-md-row flex-column text-md-start text-center gap-3">
+                <a href="index.html"><img src="assets/images/logo/footer-logo.svg" alt="site-logo-footer"></a>
+                <figcaption>
+                  <p>Lorem ipsum dolor sit amet consectetur. Est massa eget metus faucibus in.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="submit d-flex justify-content-end gap-3">
+              <form id="subscribeForm"
+                class="form-group d-flex flex-md-row flex-column align-items-center justify-content-center justify-content-md-between justify-content-lg-end gap-3 my-lg-3 mt-4 w-100">
+                <input type="hidden" name="access_key" value="0ab6a8d2-40e2-4287-9617-5d0fbf1c5ce5">
+                <div class="pl-0">
+                  <input class="form-control w-100" type="email" name="email" placeholder="Email" required>
+                </div>
+                <button class="hover1" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="py-lg-5 py-3">
+        <div class="w-100">
+          <ul class="m-auto d-flex align-items-center justify-content-between flex-md-row flex-column">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="productdetail.html">Product</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="container">
+        <div class="d-flex justify-content-center align-items-center mt-lg-5 mt-4 my-1 m-auto">
+          <h6>Follow Us:</h6>
+          <div class="d-flex">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Linkedin"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center my-1 m-auto">
+          <h6>Payment Method:</h6>
+          <div class="d-flex">
+            <a href="#" aria-label="CC Visa"><i class="fa-brands fa-cc-visa"></i></a>
+            <a href="#" aria-label="CC Mastercard"><i class="fa-brands fa-cc-mastercard"></i></a>
+            <a href="#" aria-label="CC Stripe"><i class="fa-brands fa-cc-stripe"></i></a>
+            <a href="#" aria-label="CC Paypal"><i class="fa-brands fa-cc-paypal"></i></a>
+            <a href="#" aria-label="CC Jcb"><i class="fa-brands fa-cc-jcb"></i></a>
+          </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center flex-lg-row flex-column-reverse ">
+          <p>Copyright © 2025 Grubfurn. All rights reserved.</p>
+          <div class="d-flex border-0 justify-content-center align-items-center flex-sm-row flex-column">
+            <a href="#" aria-label="Terms & Conditions">Terms and Conditions</a>
+            <a href="#" aria-label="Privacy Policy">Privacy Policy</a>
+            <a href="#" aria-label="Cookies Policy">Cookies Policy</a>
+          </div>
+        </div>
+      </div>
+      <div id="subscribePopupOverlay" class="popup-overlay"></div>
+      <div id="subscribeSuccessPopup" class="popup">
+        <div class="popup-content d-flex flex-column justify-content-center align-items-center gap-2 gap-lg-3 ">
+          <img src="assets/images/gif/Subscribed.gif" alt="Footer-form-success">
+          <h4>Congratulations!</h4>
+          <h5>You have successfully subscribed!</h5>
+          <a class="close-popup-subscribe hover1">Close</a>
+        </div>
+      </div>
+    </footer>
+    <!-- ======== End of 1.16. Footer Section ========  -->
+  </div>
+
+  <!-- bootstrap min javascript  -->
+  <script src="assets/js/javascript-lib/bootstrap.min.js"></script>
+  <!-- j Query -->
+  <script src="assets/js/jquery.js"></script>
+  <!-- slick slider js -->
+  <script src="assets/js/slick.min.js"></script>
+  <!-- main javascript -->
+  <script src="assets/js/custom.js"></script>
+  <!-- animation from javascript -->
+  <script src="assets/js/aos.js"></script>
+
+  <script>
+    AOS.init({
+      once: true,
+      duration: 1500,
+    });
+  </script>
+
+</body>
+
+</html>

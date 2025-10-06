@@ -1,0 +1,1548 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Rosario:ital,wght@0,300..700;1,300..700&display=swap');
+
+/* 
+Theme Name:     Grubfurn
+Theme URI:      https://html-templates.evonicmedia.com/grubfurn/index.html#
+Author:         Hammad_Bukhari
+Author URI:     
+Description:    Grubfurn is a modern, elegant furniture e-commerce website template. 
+                It features a clean and minimalist design focused on showcasing 
+                premium furniture products. The theme includes comprehensive shopping 
+                functionality, product galleries, responsive design, and interactive 
+                elements like sliders and animations. Built with Bootstrap and 
+                optimized for performance, it offers a seamless shopping experience 
+                across all devices.
+Version:        1.0.0
+License:        
+License URI:
+
+ [Table of Content]
+ 01. Reset
+ 02. Global Style
+	01. Index Page Style
+        section Index Page
+            1.0. Header Section
+            1.1. Hero Section
+            1.2. Slider Section
+            1.3.  Achieve Section
+            1.4. Services Section
+            1.5. Rooms Section
+            1.6. SofaChair Section
+            1.7. Variant Section
+            1.8. Testimonial Section
+            1.9. Team Section
+            1.10. Discount Section
+            1.11. Faq Section
+            1.12. News Section
+            1.13. Brands Section
+            1.14. Contact Section
+            1.15. Map Section
+            1.16. Footer Section
+   
+    02. ProductDetails Page Style
+         section ProductDetails Page
+            2.1. ProductDetails Section
+            2.2. Description Section
+
+    03. Shop Page Style
+         section Shop Page
+            3.1. Products Section
+
+    04. Contact Page Style
+
+    05. Team Page Style
+
+    06. Blog Page Style
+
+    07. Blog Detail Page Style
+         section Blog Detail Page
+            7.1. BlogDetail Section
+
+    08. Testimonial Page Style
+         section Testimonial Page
+            8.1. Reviews Section
+
+    09. Faq Page Style
+
+    10. 404 Page Style
+         section 404 Error Page
+            10.1 404 Error Section
+
+    11. Coming Soon Page Style
+         section Coming Soon Page
+            11.1 Coming Soon Section
+ */
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+p,
+blockquote,
+pre,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+}
+
+
+/* HTML5 display-role reset for older browsers */
+/* =====  01. Reset  ====== */
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+}
+
+button:focus {
+  outline: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+select {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+select::-ms-expand {
+  display: none;
+}
+
+label {
+  font-weight: normal;
+}
+
+iframe {
+  width: 100%;
+}
+
+/* =====  End of 01. Reset  ====== */
+/* ===== 02. Global Style ===== */
+h1 {
+  font-size: 68px;
+  font-weight: 700;
+  line-height: 100%;
+  font-family: 'Rosario';
+  
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 100%;
+  font-family: 'Rosario';
+}
+
+h3 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 100%;
+  font-family:  'Rosario';
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 100%;
+  font-family:  'Rosario';
+}
+
+h5 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 100%;
+  font-family:  'Rosario';
+}
+
+h6 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  font-family:  'Rosario';
+}
+
+p {
+  font-size: 16px;
+  font-weight: 400;
+  font-family:  'Rosario';
+  line-height: 16px;
+}
+button {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.btn-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+a {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  font-family:  'Rosario';
+  text-decoration: none;
+}
+
+i {
+  font-size: 12px;
+  color: black;
+}
+/* figure{
+  width: 100%;
+}
+img{
+  width: 100%;
+} */
+
+i:hover {
+  color: rgb(209,50,66);
+  transition: 0.3s ease !important;
+
+}
+
+/* input area sugguseation color */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  background-color: transparent;
+  -webkit-text-fill-color: #3F2B27;
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+span {
+  background: linear-gradient(
+  90deg,                
+  #3D154B 5%,       
+  #DF3542 45%,            
+  #FFD29C 74%           
+);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+}
+
+.active {
+  color: #E6B938;
+}
+
+.hover1 {
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+background: linear-gradient(
+  130deg,
+  #3D154B 5%,
+  #DF3542 55%,
+  #FFD29C 95%
+);
+  color:#ffffff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  transition: 0.4s ease;
+  text-align: center;
+}
+.hover1:hover {
+  color: #ffffff;
+background: linear-gradient(
+  -130deg,
+  #3D154B 5%,
+  #DF3542 55%,
+  #FFD29C 95%
+);
+}
+.hover2 {
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  width: 180px;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid rgb(22,0,30);
+  background-color: rgb(22,0,30);
+  color: #ffffff;
+  padding: 12px 40px;
+  border-radius: 50px;
+  transition: 0.4s ease;
+  text-align: center;
+}
+.hover2:hover {
+  color: #000000;
+  background-color:#ffffff;
+  border: 1.5px solid #3F2B27;
+}
+.hover3 {
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  width: 180px;
+  justify-content: center;
+  border: 1.5px solid rgb(22,0,30);
+  background-color: #ffffff;
+  color: #000000;
+  padding: 12px 40px;
+  border-radius: 50px;
+  transition: 0.4s ease;
+  text-align: center;
+}
+.hover3:hover{
+  background-color: rgb(22,0,30) ;
+  color: #ffffff;
+}
+.circle {
+  width: 30px;
+  height: 30px;
+ background: linear-gradient(
+  90deg,                
+  #3D154B 5%,       
+  #DF3542 45%,            
+  #FFD29C 74%             
+);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.text-inside {
+  color: #000000;
+}
+
+@keyframes grow {
+
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: scale(1.3);
+    color: #3b2a25;
+  }
+}
+
+@keyframes grow1 {
+
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: scale(1.3);
+    color: #FFF6DF;
+
+  }
+}
+
+@keyframes zoomInOut {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+@keyframes growBar {
+  to {
+    height: var(--bar-height);
+  }
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* ===== End of 02. Global Style ===== */
+/* ===== 1.0. Header Section ===== */
+header {
+  width: 100%;
+}
+header .navbar {
+  z-index: 1;
+  position: relative;
+  padding: 30px 0px;
+}
+header .nav-logo img {
+  width: 150px;
+}
+header .navbar-collapse {
+  justify-content: center;
+}
+header .right-sidbar {
+  width: 280px;
+  position: fixed;
+  height: 100vh;
+  top: 0;
+  left: -355px;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding: 20px 20px 20px 0px;
+  z-index: 99;
+  background-color: white;
+  color: #000000;
+}
+header #slid-drop {
+  display: none;
+}
+header #slid-drop li {
+  padding: 12px 0px;
+}
+
+header #slid-btn:hover button,
+header #slid-btn:hover i {
+  color: rgb(180,45,69);
+}
+
+header .page-btn {
+  padding: 8px 0px;
+  color: #FFF6DF;
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+}
+
+header .navbar ul li a {
+  color: #3F2B27;
+  padding: 12px;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+header .navbar ul li a.active,
+header .navbar ul li a:hover {
+  color:rgb(180,45,69) !important;
+}
+
+header .navbar ul li a:active i,
+header .navbar ul li a:hover i {
+  color:rgb(180,45,69);
+}
+
+header .dropdown ul {
+  width: 200px;
+}
+
+header .dropdown ul li a.active,
+header .dropdown ul li a:hover {
+  background-color: rgb(180,45,69);
+}
+
+header .dropdown-menu {
+  padding: 0px;
+  display: block;
+  overflow: hidden;
+  transition: all 0.3s ease-in;
+  visibility: hidden;
+  background-color: white;
+}
+
+header .navbar .dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+header .dropdown ul li a {
+  color:rgb(180,45,69);
+}
+
+header .dropdown i {
+  font-size: 12px;
+  padding: 0 5px;
+}
+
+header .dropdown ul li a:hover {
+  background-color: #FFF6DF;
+  color:rgb(180,45,69) !important;
+}
+header .icon-link {
+  display: inline-block;
+}
+header .open-aside {
+  padding: 7px 10px;
+  background-color: #3F2B27;
+  border: none;
+  border-radius: 10px;
+  font-size: 25px;
+  color: #ffffff;
+  display: none;
+  z-index: 2;
+  cursor: pointer;
+}
+header .fa-bars::before {
+  color: #FFF6DF;
+}
+
+header aside .fa-xmark {
+  padding: 6px 10px;
+  background-color: #FFF6DF;
+  color: #3F2B27;
+  border: none;
+  border-radius: 10px;
+  font-size: 22px;
+}
+
+header aside .fa-xmark:hover {
+  background-color: black;
+  transition: 0.3s ease;
+}
+
+header aside .fa-caret-down {
+  color:rgb(180,45,69) ;
+  font-size: 22px;
+}
+
+header a .fa-sort-down {
+  position: relative;
+  top: -1px;
+}
+
+header aside a {
+  color: #222121;
+}
+
+header aside a.active,
+header aside a:hover {
+  color: black ;
+}
+
+header .aside-dropdwon {
+  display: block;
+}
+
+header aside li {
+  padding: 8px;
+}
+li-nav-i
+
+header .right-sidbar ul li a,
+header .right-sidbar .aside-dropdwon li a {
+  color: #FFF6DF;
+}
+
+/* ===== End of  1.0. Header Section ===== */
+/* ===== 1.1. Hero Section ===== */
+.Hero{
+ padding-top: 100px;
+ padding-bottom: 100px;
+}
+.Hero p{
+  line-height: 20px;
+}
+ .Hero .spend-card {
+  background-color: #dc3545;
+  color: white;
+  padding: 20px;
+  border-radius: 2rem;
+  text-align: left;
+  width: 100%;
+  max-width: 380px;
+}
+.Hero .fa-plus{
+background: linear-gradient(
+  90deg,                
+  #3D154B 5%,       
+  #DF3542 45%,            
+  #FFD29C 74%             
+);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 34px;
+}
+.Hero .bar-fill {
+  --bar-height: 90%;
+  animation-delay: 0.4s;
+}
+.Hero .bar-fill_1 {
+  --bar-height: 50%;
+  animation-delay: 0.4s;
+}
+.Hero .bar-fill_2 {
+  --bar-height: 70%;
+  animation-delay: 0.4s;
+}
+.Hero .bar-fill_3 {
+  --bar-height: 100%;
+  animation-delay: 0.4s;
+}
+.Hero .bar-fill_4 {
+  --bar-height: 30%;
+  animation-delay: 0.4s;
+}
+ .Hero .bar-chart {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 120px;
+  margin-top: 20px;
+}
+
+ .Hero .bar-wrapper {
+  text-align: center;
+  width: 14%;
+}
+
+ .Hero .bar {
+  width: 100%;
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.Hero .bar-fill {
+  background-color: white;
+  width: 100%;
+  height: 0%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-radius: 6px;
+  animation: growBar 1s ease-out forwards;
+}
+
+.Hero .highlight .bar-fill {
+  background-color: #1a0315;
+}
+
+ .Hero .bar-value {
+  font-size: 0.7rem;
+  color: white;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.Hero .bar-label {
+  font-size: 0.75rem;
+  margin-top: 5px;
+}
+.Hero .spend-card{
+  display: none;
+  top: -13%;
+border-bottom: 28px solid white;
+border-right: 28px solid white;
+border-radius: 0px;
+}
+.Hero .spend-card{
+  width: 100% ;
+  }
+.Hero .p-0{
+  border-right: white 8px solid;
+  border-top: white 8px solid;
+  width: 70%;
+}
+ .Hero .stats-card {
+  background-color: #14001a;
+  color: white;
+  border-radius: 24px;
+  padding: 50px 20px;
+  text-align: center;
+  width: 100%;
+  border-radius: 15px;
+}
+
+.Hero .stats-number {
+  font-size: 40px;
+  font-weight: 100;
+}
+.Hero i{
+  color: rgb(255,180,4);;
+}
+ .Hero .stats-label {
+  font-size: 16px;
+  margin-top: 10px;
+}
+.Hero .stats-card {
+  top: 49%;
+  right: 8%;
+  border: white 28px solid;
+  width: 187px;
+height: 285px;
+}
+
+
+
+
+/* ===== End of 1.1. Hero Section ===== */
+/* ===== 1.2. Slider Section ===== */
+
+.Slider {
+  overflow: hidden;
+}
+
+.Slider .scroll-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.Slider .scroll-track {
+  display: inline-flex;
+  animation: scroll-left 20s linear infinite;
+  gap: 100px; 
+}
+
+.Slider .text-stroke {
+  color: rgb(204,49,67);
+  font-size: 51px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.Slider .text-stroke {
+  font-size: 51px;
+  color: transparent; /* make text transparent */
+  -webkit-text-stroke: 1px rgb(204,49,67); /* stroke color */
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+/* ===== End of 1.2. Slider Section ===== */
+/* ===== 1.3. Achieve Section ===== */
+.Achieve{
+  padding: 100px 0;
+}
+.Achieve .px-2{
+  color: white;
+background-color: rgb(223,53,66);
+border-radius: 50%;
+width: 30px;
+height: 30px;
+}
+.Achieve .hover2{
+  width: 50%;
+  display: flex;
+}
+.Achieve .col-lg-8 img{
+  width: 85%;
+
+}
+.Achieve .gap-4 p{
+  line-height: 20px;
+}
+.Achieve  .position-absolute{
+  top: 45%;
+  left: 50%;
+  background-color: whitesmoke;
+  border-radius: 15px;
+}
+.Achieve .gap-3{
+  background-color: white;
+}
+.Achieve .position-relative  .position-absolute h6{
+  color: red;
+}
+.Achieve .position-relative .align-items-center {
+  top: -15%;
+  left: 80%;
+  transform: rotate(270deg);
+}
+/* ===== End of 1.3.  Achieve Section ===== */
+/* <!-- ======== 1.4. Services Section ======== --> */
+.Services{
+padding-bottom: 100px;
+}
+.Services h2{
+  width: 94%;
+}
+.Services .drop_down {
+  margin-top: 1%;
+}
+.Services .accordion-button::after {
+  display: none;
+}
+.Services .d-sm-flex{
+  position: relative;
+}
+.Services .p-3{
+background-color: rgb(223,53,66);
+border-radius: 10px;
+color: #ffffff;
+}
+.Services .p-3 a{
+  color: white;
+}
+.Services .accordion-item,
+.accordion-button {
+  border: none;
+  box-shadow: none ;
+}
+.Services .accordion-button:focus {
+  box-shadow: none;
+}
+.Services .accordion-button:not(.collapsed) {
+  background-color: transparent;
+}
+.Services i{
+  background-color: rgb(209,50,66);
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Services .accordion-button {
+  padding: 1%;
+}
+.Services .accordion-button:not(.collapsed) {
+ color: rgb(209,50,66);
+}
+.Services .d-sm-flex span{
+  background-color: black !important;
+}
+/* <!-- ======== End 1.4. Services Section ======== --> */
+/* <!-- ======== 1.5. Pojects Section ======== --> */
+.Projects {
+  padding: 100px 0 0 0;
+  background-color: #16001E;
+}
+.Projects hr{
+  width: 35%;
+  color: white;
+}
+.Projects .justify-content-between{
+color: white;
+}
+.Projects img{
+  height: 383px;
+}
+ .Projects .swiper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.Projects .py-4{
+  height: 100%;
+}
+/* .Projects .gap-md-2{
+  padding: 48px 16px;
+} */
+.Projects .swiper-slide img {
+  height: auto;
+  border-radius: 10px;
+}
+.Projects .custom-nav-wrapper {
+  display: flex;
+  position: absolute;
+  z-index: 999;
+  gap: 15px;
+  margin-top: -44px;
+  margin-left: 44%;
+
+}
+.Projects .custom-nav {
+  width: 40px;
+  height: 40px;
+  background-color: #FFF6DF; 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.Projects .fa-arrow-left{
+  color: #000000;
+}
+.Projects .fa-arrow-right{
+  color: #000000;
+}
+
+.Projects .custom-nav:hover {
+  background-color: #c0392b;
+  color: #FFF6DF;
+}
+.Projects .gap-md-2{
+  background-color: whitesmoke;
+  border-radius: 20px;
+}
+.Projects a{
+margin-top: 50px;
+}
+
+/* <!-- ======== End 1.5. Projects Section ======== --> */
+/* <!-- ======== 1.6. Seo Section ======== --> */
+.Seo{
+  padding-top: 100px;
+}
+.Seo .gap-md-1{
+  background-color: rgb(223,53,66);
+  border-radius: 20px;
+  color: #FFF6DF;
+  padding: 100px 50px;
+}
+.Seo .gap-5 p{
+  width: 93%;
+}
+.Seo .gap-2 p{
+  width: 75%;
+}
+.Seo .image-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+.Seo .slider-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 15s linear infinite;
+}
+
+.Seo .slider-track figure {
+  margin: 0;
+}
+
+.Seo .slider-track img {
+  width: 250px;
+  height: auto;
+  margin-right: 20px;
+}
+.Seo .pt-0 {
+    width: 30%;
+}
+
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* <!-- ======== End 1.6. Seo Section ======== --> */
+/* <!-- ========1.7. Plan Section ======== --> */
+.Plan{
+  padding-top: 100px;
+}
+.Plan .p-4{
+  background-color:rgb(248,214,217);
+  border-radius: 5px;
+}
+.Plan .gap-4 .justify-content-start .p-0{
+ font-size: 16px;
+}
+.Plan .gap-3 i{
+  background: linear-gradient(to right, #6a0d67, #e0245e, #fca85d);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: #FFF6DF;
+}
+/* <!-- ======== End 1.7. Plan Section ======== --> */
+/* <!-- ======= 1.8. Reviews Section ======== --> */
+.Reviews{
+  padding-top: 100px;
+}
+.Reviews .align-items-center{
+ transform: rotate(270deg);
+top: 200px;
+} 
+.Reviews .flex-sm-row .pt-0{
+  width: 50%;
+}
+.Reviews .swiper {
+  overflow: hidden;
+}
+
+.Reviews .p-5{
+  background-color: rgb(22,0,30);
+  border-radius: 20px;
+  margin-top: 40px;
+}
+.Reviews i{
+  color: rgb(248,188,46);
+}
+.Reviews .align-items-start  p{
+  color: #FFF6DF;
+}
+.Reviews .align-items-start figure{
+  width: 15%;
+}
+.Reviews .align-items-start img{
+  height: 60px;
+  width: 60px;
+}
+.Reviews .w-50 h4{
+  color: #FFF6DF;
+}
+
+.Reviews .custom-nav {
+  width: 40px;
+  height: 40px;
+  background-color:rgb(22,0,30); 
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.Reviews .fa-arrow-left{
+  color: white;
+}
+.Reviews .fa-arrow-right{
+  color: white;
+}
+
+.Reviews .custom-nav:hover {
+  background-color: #c0392b;
+}
+
+/* <!-- =======End 1.8. Reviews Section ======== --> */
+/* <!-- ======= 1.9. Blogs Section ======== --> */
+.Blogs{
+  padding-top: 100px;
+  padding-bottom: 70px;
+}
+
+/* <!-- ======= End 1.9. Blogs Section ======== --> */
+/* <!-- =======  1.10. Your_project Section ======== --> */
+.Your_project{
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.Your_project img{
+  width: 28%;
+}
+.Your_project p{
+  width: 42%;
+}
+.Your_project .p-5{
+  background-color: rgb(223,53,66);
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+}
+.Your_project .p-5 i{
+  font-size: 74px;
+    color: #FFF6DF;
+    transform: rotate(320deg);
+}
+
+/* <!-- =======End  1.10. Your_project Section ======== --> */
+/* <!-- ======= 1.11. Footer Section ======== --> */
+footer{
+  padding-top: 20PX;
+  padding-bottom: 20px;
+}
+ footer .fa-solid{
+  background: linear-gradient(to right, #6a0d67, #e0245e, #fca85d);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #FFF6DF;
+  font-size: 20px;
+}
+footer .form-control{
+  border-radius: 20px;
+  padding: 13px 13px 13px 17px;
+}
+footer a{
+  color: #000000;
+}
+/* <!-- =======End 1.11. Footer Section ======== --> */
+
+/* --------About us page -------- */
+/* <!-- =======1.0 Aboutus Section ======== --> */
+.Aboutus{
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.Aboutus .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Aboutus .py-5 h1{
+  color: #FFF6DF;
+}
+/* <!-- =======1.0 End of Aboutus Section ======== --> */
+/* <!-- =======1.3 Working_process Section ======== --> */
+.Working_process .circle-text-wrap{
+  transform: rotate(270deg);
+  left: -200px;
+}
+.Working_process .gap-4{
+  background-color: whitesmoke;
+  border: 1px;
+}
+.Working_process .gap-4:hover{
+ background: linear-gradient(
+  90deg,                
+  rgb(110,31,72) 5%,       
+rgb(208,50,67) 45%,            
+rgb(240,133,112) 74%           
+);
+  border: 1px;
+  color: #FFF6DF;
+}
+/* <!-- =======1.3 End of Working_process Section ======== --> */
+/* <!-- =======1.4  of Team Section ======== --> */
+.Team{
+  background-color: rgb(22,0,30);
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.Team .justify-content-center h2{
+  color: #FFF6DF;
+  padding-top: 10%;
+}
+.Team .justify-content-center p{
+  color: #FFF6DF;
+  width: 43%;
+}
+.Team .col-md-4{
+  margin-top: 5%;
+  margin-bottom: -20%;
+}
+/* <!-- =======1.4 End of Team Section ======== --> */
+  /* <!-- =======1.6. of Faq Section ======== --> */
+  .Faq{
+    padding-top: 200px;
+  }
+
+  .accordion-button {
+      background-color: white;
+      color: black;
+      font-weight: 500;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color:rgb(22,0,30);
+      color: #fff;
+    }
+    .accordion-body {
+      background-color: #fafafa;
+      color: #333;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+    .accordion-button::after {
+      display: none; /* remove default icon */
+    }
+    .faq-icon {
+      margin-left: auto;
+      font-size: 18px;
+    }
+    .accordion-button.collapsed .fa-chevron-down {
+      display: inline;
+    }
+    .accordion-button:not(.collapsed) .fa-chevron-up {
+      display: inline;
+    }
+    .accordion-button.collapsed .fa-chevron-up {
+      display: none;
+    }
+    .accordion-button:not(.collapsed) .fa-chevron-down {
+      display: none;
+    }
+    .Faq i{
+  background-color: rgb(209,50,66);
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Faq .circle-text-wrap{
+  transform: rotate(270deg);
+  left: 65%;
+}
+    /* <!-- =======1.6. End of Faq Section ======== --> */
+       /* <!-- ======= End of Aaboutus page ======== --> */ 
+  /* <!-- ======= ourservices page ======== --> */ 
+.Ourservices{
+  margin-top: 50px;
+  margin-bottom: 100px;
+}
+.Ourservices .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Ourservices .py-5 h1{
+  color: #FFF6DF;
+}
+ /* <!-- ======= End of ourservices page ======== --> */ 
+  /* <!-- =======  ourprojects page ======== --> */ 
+ .Oprojects{
+     margin-top: 50px;
+  margin-bottom: 100px;
+ }
+
+.Ourprojects .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Ourprojects .py-5 h1{
+  color: #FFF6DF;
+}
+    /* <!-- =======project1 section ======== --> */ 
+    .Project1{
+      margin-top: 100px;
+      margin-bottom: 100px;
+    }
+        /* <!-- ======= End of project1 section ======== --> */ 
+    /* <!-- ======= End of ourprojects page ======== --> */ 
+     /* <!-- ======= keyword page ======== --> */ 
+      .Keyword{
+     margin-top: 50px;
+  margin-bottom: 100px;
+ }
+
+.Keyword .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Keyword .py-5 h1{
+  color: #FFF6DF;
+}
+.Overview i{
+    color: white;
+background-color: rgb(223,53,66);
+border-radius: 50%;
+width: 70px;
+height: 70px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 40px
+}
+.Overview .px-4{
+  border: 1px solid rgb(186,186,186);
+  border-radius: 10px;
+}
+.Image{
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+        /* <!-- ======= End of keyword page ======== --> */ 
+             /* <!-- ======= ourblog page ======== --> */ 
+      .Ourblog{
+     margin-top: 50px;
+ }
+
+.Ourblog .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Ourblog .py-5 h1{
+  color: #FFF6DF;
+}
+  /* <!-- ======= End of ourblog page ======== --> */ 
+        /* <!-- ======= Blogdetail page ======== --> */ 
+      .Blogdetail{
+     margin-top: 50px;
+     margin-bottom: 100px;
+ }
+
+.Blogdetail .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Blogdetail .py-5 h1{
+  color: #FFF6DF;
+}
+ .TechnicalSEO i{
+    color: white;
+    background-color: rgb(223,53,66);
+border-radius: 50%;
+width: 20px;
+height: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 10px
+  }
+  .TechnicalSEO span{
+    background-color: #000000 !important;
+  } 
+  .Comment{
+    padding-top: 50px;
+    padding-bottom: 100px;
+  }
+ 
+  .Comment a{
+  padding: 12px 38px;
+  }
+  /* <!-- ======= End of Blogdetail page ======== --> */ 
+  /* <!-- =======  Ourteam page ======== --> */ 
+   .Ourteam{
+     margin-top: 50px;
+     margin-bottom: 100px;
+ }
+
+.Ourteam .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Ourteam .py-5 h1{
+  color: #FFF6DF;
+}
+
+.Team1{
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.Team1 .justify-content-center h2{
+color: black;
+  padding-top: 10%;
+}
+.Team1 .justify-content-center p{
+  color: black;
+  width: 43%;
+}
+.Team1 .col-md-4{
+  margin-top: 5%;
+}
+  /* <!-- ======= End of Ourteam page ======== --> */ 
+    /* <!-- ======= Priceingplan page ======== --> */ 
+   .PricingPlan{
+     margin-top: 50px;
+ }
+
+.PricingPlan .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.PricingPlan .py-5 h1{
+  color: #FFF6DF;
+}
+    /* <!-- =======  End Priceingplan page======== --> */ 
+         /* <!-- =======   Contactus page======== --> */
+            .Contactus{
+     margin-top: 50px;
+ }
+
+.Contactus .py-5{
+  background-color: rgb(22,0,30);
+  border-radius: 10px;
+}
+.Contactus .py-5 h1{
+  color: #FFF6DF;
+}
+.Contact{
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.Contact .row{
+    margin-top: 50px;
+}
+.Contact .py-5{
+  border: 1px solid rgb(220,220,220);
+}
+.Contact .py-5 input{
+  border: 1px solid rgb(220,220,220);
+}
+.Contact .py-5 .h-100{
+padding-top: 50px;
+padding-bottom: 50px;
+}
+.Contact .gap-3{
+  border: 1px solid rgb(220,220,220);
+}
+.Contact .gap-3:hover{
+  background-color: rgb(22,0,30);
+  color: white;
+}
+.Contact .gap-3 i{
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(22,0,30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.Map{
+  margin-bottom: 100px;
+}
+    /* <!-- =======  End of Contactus page======== --> */ 
+    /* <!-- =======  comingsoon page======== --> */ 
+    .Coming h1{
+      font-size: 174px;
+    }
+    .Coming{
+      margin-top: 100px;
+    }
+    .Coming i{
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      background-color: rgb(22,0,30);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 20px;
+    }
+    /* <!-- =======  End of Comingsoon page======== --> */ 

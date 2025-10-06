@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expertense</title>
+  <!-- favicon  -->
+  <link rel="shortcut icon" href="assets/images/logo/footer-logo.svg" type="image/x-icon" />
+  <!-- faremwork of css -->
+  <link rel="stylesheet" href="assets/css/bootstrap-lib/bootstrap.min.css" />
+  <!-- style sheet of css -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- Responsive sheet of css -->
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <!-- fonts awsome icon link  -->
+  <link rel="stylesheet" href="assets/font-awesome-lib/icon/all.min.css" />
+  <!-- slick-slider link css -->
+  <link rel="stylesheet" href="assets/css/slick.min.css" />
+  <!-- animation of css -->
+  <link rel="stylesheet" href="assets/css/aos.css" />
+  <!-- animation of css -->
+  <link rel="stylesheet" href="assets/css/aos.css" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="site-wrapper">
+  <!-- ======== 1.0. Header Section ======== -->
+    <header>
+      <nav class="container navbar navbar-expand-lg navbar-expand-md">
+        <div class="container-fluid">
+          <!-- site logo -->
+          <div data-aos="fade-down" data-aos-duration="1000">
+            <a class="nav-logo p-0" href="index.html">
+              <figure>
+                <img src="assets/images/logo/logo ex.svg" alt="logo" />
+              </figure>
+            </a>
+          </div>
+          <div class="collapse navbar-collapse m-auto mt-md-3" id="navbarSupportedContent" data-aos="fade-down"
+            data-aos-duration="1000">
+            <ul
+              class="navbar-nav d-flex justify-content-center align-items-center gap-lg-4 gap-md-2 gap-sm-2 gap-2 mb-2 mb-lg-0 flex-grow-1">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="dropdown-item" href="aboutus.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ourservices.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ourblog.html">Blog</a>
+              </li>
+              <li class="dropdown">
+                <a class="nav-link" href="#">Pages <i class="fa-sharp fa-solid fa-sort-down"></i></a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="ourproject.html">Projects</a>
+                  </li>
+                  <li><a class="dropdown-item" href="ourblog.html">Blog</a></li>
+                  <li>
+                    <a class="dropdown-item" href="blogdetail.html">Blog Details</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="ourteam.html">Our Team</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="keyword.html">Keyword Research</a>
+                  </li>
+                  <li><a class="dropdown-item" href="priceingplan.html">Price Plan</a></li>
+                  <li><a class="dropdown-item" href="404.html">404</a></li>
+                  <li>
+                    <a class="dropdown-item" href="coming.html">Coming Soon</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <a href="#" class="hover1 m-auto d-none d-md-block">Contact Us</a>
+          </div>
+          <div class="d-flex align-items-center gap-0 gap-sm-1">
+            <a href="#" class="icon-link d-block d-md-none" aria-label="Aside Navigation">
+              <i class="fa-solid fa-bars open-aside" onclick="open_aside()"></i>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <!--===== aside navigation slidebar =====-->
+      <aside>
+        <div id="mySidenav" class="right-sidbar">
+          <div class="side-nav-logo d-flex justify-content-between align-items-center ps-2 pe-1 nav-logo">
+            <figure class="navbar-brand">
+              <a href="index.html"><img src="assets/images/logo/logo ex.svg" alt="img" /></a>
+            </figure>
+            <button class="fa-solid fa-xmark" onclick="close_aside()" aria-label="Toggle Button"></button>
+          </div>
+          <ul>
+            <li class="nav-item">
+              <a class="active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="productdetail.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="shop.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item pt-0">
+              <div class="d-flex align-items-center justify-content-between" id="slid-btn">
+                <button class="a-slid page-btn">Pages</button>
+                <i class="fa-solid fa-caret-down pe-2"></i>
+              </div>
+              <ul id="slid-drop">
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="blogdetail.html">Blogs Detail</a></li>
+                <li><a href="testimonial.html">Testimonial</a></li>
+                <li><a href="faqs.html">FAQS</a></li>
+                <li><a href="404.html">404</a></li>
+                <li><a href="coming.html">Coming Soon</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </header>
+    <!-- ======== End of  1.0. Header Section ========  -->
+    <!-- ======== 1.0. Contactus Section ======== -->
+    <section class="Contactus">
+      <div class="py-5 px-3 d-flex align-items-center justify-content-center">
+        <h1> Contact Us</h1>
+      </div>
+    </section>
+    <!-- ======== 1.0. End of Contactus Section ======== -->
+    <!-- ======== 1.1 Contact Section ======== -->
+    <section class="Contact">
+      <div class="container">
+        <div class="d-flex w-100">
+          <div class="circle-text-wrap d-none d-sm-flex w-50 align-items-center">
+            <div class="circle position-relative">
+              <h5 class="text-inside">Co</h5>
+            </div>
+            <h5 class="text-continue">ntact us</h5>
+            <hr class="w-25 ms-3" />
+          </div>
+
+          <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200"
+            class="d-flex flex-column w-75 align-items-center justify-content-center ">
+            <h2>
+              Ready to Work
+              <span> your Next Projects</span>
+            </h2>
+          </div>
+          <div class="w-25">
+            <a href="#" class="hover2">Read More</a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-8">
+            <div class="py-5 px-4">
+              <div class="d-flex flex-column gap-4">
+                <div class="d-flex gap-4">
+                  <input type="text" class="w-100 py-2" placeholder="Name">
+                  <input type="text" class="w-100 py-2" placeholder="Email">
+                </div>
+                <div class="d-flex gap-4">
+                  <input type="text" class="w-100 py-2" placeholder="Phone">
+                  <input type="text" class="w-100 py-2" placeholder="Website">
+                </div>
+                <div>
+                  <input type="text" placeholder="Comment" class="w-100 h-100 justify-content-start align-items-start">
+                </div>
+                <div>
+                  <a href="" class="hover2">Send Message</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="d-flex flex-column gap-5 ">
+              <div class="d-flex gap-3 p-4">
+                <div>
+                  <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                  <h3><span>Phone</span> </h3>
+                  <h6>+123456789013</h6>
+                </div>
+              </div>
+              <div class=" d-flex gap-3 p-4">
+                <div>
+                  <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                  <h3><span>Phone</span> </h3>
+                  <h6>+123456789013</h6>
+                </div>
+              </div>
+              <div class=" d-flex gap-3 p-4">
+                <div>
+                  <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                  <h3><span>Phone</span> </h3>
+                  <h6>+123456789013</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== 1.1 End of Contact Section ======== -->
+         <!-- ======== 1.2 Map Section ======== -->
+          <section class="Map">
+            <div class="container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3476.417988897546!2d71.7073935105174!3d29.387326075157972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b91671a4610c7%3A0xd9c0f10f18aa1239!2sALPHA%20SQUARE!5e0!3m2!1sen!2s!4v1756119424680!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </section>
+   <!-- ======== 1.2 End of Map Section ======== -->
+    <hr>
+    <!-- ======= 1.3. Your_project Section ======== -->
+    <section class="Your_project">
+      <div class="container">
+        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-md-0 gap-2 ">
+          <div class="d-flex flex-column gap-3 ">
+            <div>
+              <figure data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200">
+                <img src="assets/images/logo/logo ex.svg" alt="">
+              </figure>
+            </div>
+            <div>
+              <p>Lorem ipsum dolor sit amet consectetur. In nulla nunc arcu velit massa mauris molestie hac. Hac</p>
+            </div>
+          </div>
+          <div class="d-flex  align-items-center justify-content-center gap-md-4 gap-0">
+            <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200">
+              <h1>Let's Talk About <span> Your Project </span> </h1>
+            </div>
+            <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200"
+              class=" d-flex align-items-center justify-content-center p-5 ">
+              <i class="fa-solid fa-right-long"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr class="w-100">
+    <footer>
+      <div class="container">
+        <div class="row gy-3">
+          <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200" class="col-md-3 col-sm-6 col-6">
+            <div class="d-flex flex-column gap-4">
+              <div>
+                <h5>About Us</h5>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div>
+
+                  <a href="#">About Us</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Services</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Marketing</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Testimonials</a>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200" class="col-md-3 col-sm-6 col-6">
+            <div class="d-flex flex-column gap-4">
+              <div>
+                <h5>Quick Links</h5>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div>
+
+                  <a href="#">Keyword research</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Social Media Marketing</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Content Marketing</a>
+
+                </div>
+                <div>
+
+                  <a href="#">Email Marketing</a>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200" class="col-md-3 col-sm-6 col-6">
+            <div class="d-flex flex-column gap-4">
+              <div class="d-flex flex-column gap-4">
+                <div>
+                  <h5>Contact Us</h5>
+                </div>
+                <div class="d-flex flex-row flex-sm-column gap-5">
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-phone-volume d-flex align-items-center justify-content-center"></i>
+                    <div>
+                      <div>
+                        <h5>Phone</h5>
+                      </div>
+                      <div>
+                        <a href="#">+123456789013</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-envelope d-flex align-items-center justify-content-center"></i>
+                    <div>
+                      <div>
+                        <h5>Email</h5>
+                      </div>
+                      <div>
+                        <a href="#">name@email.com</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-aos="zoom-in" data-aos-duration="400" data-aos-delay="200" class="col-md-3 col-12">
+            <div class="d-flex flex-column gap-4">
+              <div>
+                <h5>Newsletters</h5>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div>
+                  <p>Ipsam esse debitis dolor neque</p>
+                </div>
+                <input type="text" placeholder="Enter Your Email" class="form-control d-flex " />
+                <div>
+                  <a href="" class="hover2">Subscribe</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <hr class="w-100">
+    <section class="Copy_right">
+      <div class="container">
+        <div class="d-flex justify-content-center text-center">
+          <p>Copyright © 2025 Expertense By Evonicmedia. all Rights Reserved.</p>
+        </div>
+      </div>
+    </section>
+    <!-- =======End 1.3. Your_project Section ======== -->
+  </div>
+  <!-- bootstrap min javascript  -->
+  <script src="assets/js/javascript-lib/bootstrap.min.js"></script>
+  <!-- j Query -->
+  <script src="assets/js/jquery.js"></script>
+  <!-- slick slider js -->
+  <script src="assets/js/slick.min.js"></script>
+  <!-- main javascript -->
+  <script src="assets/js/custom.js"></script>
+  <!-- animation from javascript -->
+  <script src="assets/js/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 1500,
+    });
+  </script>
+</body>
+<script src="assets/js/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,
+    duration: 1500,
+  });
+</script>
+
+</html>/

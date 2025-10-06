@@ -1,0 +1,673 @@
+/* ===== 02. Global Style ===== */
+@media screen and (max-width: 1200px) {
+    h1{
+        font-size: 40px;
+    }
+    h2{
+        font-size: 28px;
+    }
+    h3{
+        font-size: 22px;
+    }
+    h4{
+        font-size: 20px;
+    }
+    h5{
+        font-size: 17px;
+    }
+    h6{
+        font-size: 16px;
+    }
+    p{
+        font-size: 14px;
+    }
+    .hover1{
+        padding: 10px 20px;
+    }
+    .hover1{
+        font-size: 14px;
+    }
+    .hover2{
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    h1{
+        font-size: 36px;
+       }
+       h2{
+        font-size: 24px;
+       }
+       h3{
+        font-size: 20px;
+       }
+       h4{
+        font-size: 18px;
+       }
+       h5{
+        font-size: 16px;
+       }
+       h6{
+        font-size: 16px;
+       }
+       p{
+        font-size: 14px;
+       }
+}
+
+@media screen and (max-width: 480px) {
+    h1{
+        font-size: 36px;
+       }
+       h2{
+        font-size: 24px;
+       }
+       h3{
+        font-size: 20px;
+       }
+       h4{
+        font-size: 18px;
+       }
+       h5{
+        font-size: 16px;
+       }
+       h6{
+        font-size: 16px;
+       }
+       p{
+        font-size: 14px;
+       }
+       figure{
+        width: 100%;
+       }
+       img{
+        width: 100%;
+       }
+}
+
+/* ===== End of 02. Global Style ===== */
+/* ========= 1.0. Header Section ========= */
+@media screen and (max-width: 991px) {
+    header .navbar {
+        padding: 15px 0px;
+    }
+
+    header .open-aside {
+        display: block;
+        margin: 0px 5px;
+    }
+
+    header .nav-logo img {
+        width: 85%;
+    }
+
+    header .side-nav-logo {
+        padding-bottom: 20px;
+    }
+
+    header .right-sidbar .IconModal .icon-link i {
+        color: #FFF6DF;
+        font-size: 25px;
+    }
+
+    header .right-sidbar .IconModal .icon-link i:hover {
+        color: #FCD363;
+    }
+
+    header .navbar-expand-lg .navbar-collapse {
+        justify-content: end;
+        margin-right: 50px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    header .nav-logo img {
+        width: 110px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .icon-link i {
+        margin-right: 0;
+    }
+
+    header .nav-logo img {
+        width: 110px;
+    }
+
+    header aside .fa-xmark {
+        font-size: 20px;
+    }
+
+    header .open-aside {
+        padding: 6px 8px;
+        font-size: 22px;
+    }
+
+    header .IconModal i {
+        font-size: 18px;
+    }
+
+    header .IconModal :nth-child(2) i,
+    header .IconModal :nth-child(5) i {
+        font-size: 22px;
+    }
+
+}
+/* ========= End of 1.0. Header Section ========= */
+/* ========= 1.1. Hero Section ========= */
+@media screen and (max-width: 1440px) {
+       .Hero .spend-card{
+            top: 0%;
+            right: 41%;
+        }
+    .Hero .stats-card {
+        top: 69%;
+        right: 4%;
+        border: white 28px solid;
+        width: 218px;
+      height: 312px;
+      padding-top: 12px;
+      padding-left: 10px;
+      }
+    
+    }
+    @media screen and (max-width: 1399px){
+        .Hero .spend-card{
+            transform: scale(0.8);
+            top: -6%;
+            right: 38%;
+        }
+        .Hero .stats-card{
+            transform: scale(0.8);
+            top: 70%;
+            left: 75%;
+        }
+    
+    }
+    @media  screen and (max-width: 1200px){
+        .Hero{
+            padding-top: 70px;
+            padding-bottom: 70px;
+        }
+        .Hero .spend-card{
+            transform: scale(0.7);
+            top: -11%;
+            right: 30%;
+        }
+        .Hero .stats-card{
+            transform: scale(0.7);
+            top: 58%;
+            left: 64%;
+        }
+        figure{
+            width: 100%;
+            height: 100%;
+        }
+        img{
+            width: 100%;
+        }
+    }
+      @media  screen and (max-width: 991px){
+        .hover2{
+            padding: 7px 30px;
+        }
+           .hover3{
+            padding: 7px 30px;
+        }
+        .Hero .fa-plus{
+            width: 45px;
+            height: 45px;
+            font-size: 25px;
+        }
+        .Hero{
+            padding-top: 70px;
+            padding-bottom: 70px;
+        }
+        .Hero .spend-card{
+            transform: scale(0.6);
+            top: -20%;
+            right: 20%;
+        }
+        .Hero .p-0{
+            border-top: white 21px solid;
+        }
+        .Hero .stats-card{
+            transform: scale(0.6);
+            top: 46%;
+            left: 54%;
+        }
+      .hover3 {
+        width: 140px;
+      }
+      .Projects .swiper-slide img {
+    height: 100%;
+    border-radius: 10px;
+}
+    }
+@media screen and (max-width: 768px) {
+    .Hero{
+        padding-top: 30px;
+    }
+  .Hero .spend-card{
+    transform: scale(0.6);
+    top: -43%;
+    right: 20%;
+  }
+  .Hero .stats-card{
+    transform: scale(0.6);
+    top: -4%;
+    left: 53%;
+}
+.Hero p{
+    line-height: 15px;
+}
+.Hero .gap-3 .align-items-center figure{
+    width: 60%;
+}
+.Hero .fa-plus{
+    background: linear-gradient(to right, #6a0d67, #e0245e, #fca85d);
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+  }
+    .hover2{
+        font-size: 14px;
+        padding: 8px 30px;
+    }
+    figure{
+        width: 100% ;
+    }
+    img{
+        width: 100%;
+    }
+}
+@media  screen and (max-width: 767px){
+    .Hero{
+       padding-top: 20px;
+    }
+    .Hero .position-relative{
+        padding-top: 30px;
+    }
+    .Hero .spend-card{
+        transform: scale(0.8);
+        top: -12%;
+        right: 34%;
+      }
+      .Hero .stats-card{
+        transform: scale(0.8);
+        top: 40%;
+        left: 67%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .Hero{
+        padding-top: 10px;
+        padding-bottom: 20px;
+     } 
+     .Hero .position-relative{
+         padding-top: 30px;
+     }
+     .Hero .spend-card{
+         transform: scale(0.6);
+         top: -4%;
+         right: 25%;
+       }
+       .Hero .stats-card{
+         transform: scale(0.6);
+         top: 61%;
+         left: 60%;
+     }
+}
+@media screen and (max-width:380px){
+    .Hero .spend-card{
+        transform: scale(0.6);
+        top: -25%;
+        right: 20%;
+      }
+      .Hero .stats-card{
+        transform: scale(0.6);
+        top: 8%;
+        left: 55%;
+    }
+    
+}
+@media screen and (max-width:325px){
+    .Hero .spend-card{
+        transform: scale(0.5);
+        top: -33%;
+        right: 30%;
+      }
+      .Hero .stats-card{
+        transform: scale(0.5);
+        top: -8%;
+        left: 50%;
+    }
+    
+}
+/* ========= End of 1.1. Hero Section ========= */
+/* =========  1.2. Slider Section ========= */
+/* =========End of  1.2. Slider Section ========= */
+/* ========= 1.3.  Achieve Section ========= */
+@media screen and( max-width: 1440){
+    .Achieve .position-relative  .position-absolute{
+        top: 45%;
+        left: 40%;
+      }
+ 
+}
+@media screen and (max-width: 1200px){
+    .Achieve{
+        padding-top: 70PX;
+    }
+    .Achieve .hover2 {
+        width: 60%;
+    }
+    .Achieve .position-absolute {
+        left: 67%;
+    }
+}
+@media screen and (max-width: 768px) {
+    .Achieve .hover2{
+        width: 70%;
+        display: flex;
+      }
+      .Achieve h5{
+        font-size: 12px;
+      }
+      .Achieve .col-lg-8 h2{
+        width: 100%;
+      }
+      .Achieve .position-relative  .position-absolute{
+        top: 45%;
+        left: 55%;
+      }
+      .Achieve .position-relative .align-items-center {
+        top: 0%;
+        left: 85%;
+        transform: rotate(270deg);
+      }
+      .Achieve .position-relative .align-items-center  h5{
+       width: 60%;
+      }
+}
+@media screen and (max-width: 425px) {
+    .Achieve{
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+    .Achieve .gap-md-5 a{
+        margin-bottom: 25px;
+         }
+    .Achieve .col-lg-4 img{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .Achieve .hover2{
+        width: 100%;
+        display: flex;
+      }
+      .Achieve .position-relative  .position-absolute{
+        top: 45%;
+        left: 43%;
+      }
+     
+}
+
+/* ========= End of 1.3.  Achieve Section ========= */
+/* <!-- ======== 1.4. Services Section ======== --> */
+@media screen and (max-width: 1024px){
+    .Services .w-25 a{
+        padding: 10px 22px;
+    }
+}
+@media screen and (max-width: 992px) {
+    .Services h2{
+        width: 100%;
+    }
+    .Services .d-block {
+        width: 33%;
+    }
+    .Services .accordion-body{
+  padding: 0px;
+}
+.Services .accordion-button {
+    padding: 0px;
+  }
+}
+@media screen and (max-width: 768px){
+    .Services .w-25 a{
+        padding: 12px 10px;
+    }
+}
+@media screen and (max-width: 767px){
+.Services h5{
+    display: none;
+}
+.Services .w-25{
+    display: none;
+}
+}
+@media screen and (max-width: 425px){
+    .Services{
+        padding-bottom: 50px;
+    }
+}
+/* <!-- ======== End 1.4. Services Section ======== --> */
+/* <!-- ========  1.5. Projects Section ======== --> */
+@media screen and (max-width: 1024px){
+.Projects .py-4{
+height: 100%;
+}
+.Projects .gap-md-2{
+    padding: 20px 16px ;
+}
+.Projects a{
+    padding: 10px 17px;
+    margin-top: 9px;
+}
+}
+@media only screen and (max-width:992px){
+    .Projects .custom-nav-wrapper {
+    margin-top: -57px;
+
+}
+}
+@media screen and (max-width: 786px){
+    .Projects .gap-md-2{
+        padding: 17px 9px ;
+    }
+    .Projects a{
+        padding: 8px 10px;
+        margin-top: 40px;
+    }
+    .Projects .swiper-slide img{
+        height: 400px;
+    }
+    .Projects .custom-nav-wrapper{
+        margin-left: 90px;
+    }
+}
+@media screen and (max-width: 425px){
+    .Projects{
+        padding: 35px 0 0 0
+    }
+    .Projects .custom-nav-wrapper{
+        margin-left: 155px;
+    }
+    .Projects .gap-md-2{
+        width: 90%;
+        justify-content: center;
+    }
+    .Projects a{
+        width: 90%;
+        margin-top: 30px;
+    }
+}
+/* <!-- ======== End 1.5. Projects Section ======== --> */
+/* <!-- ========1.6. Seo Section ======== --> */
+@media screen and (max-width: 1399px){
+    .Seo .gap-md-1{
+        border-radius: 5px;
+        padding: 49px 49px;
+      }
+      .Seo .slider-track img {
+        width: 200px;
+      }
+
+}
+@media screen and (max-width: 1200px){
+    .Seo .gap-md-1{
+        border-radius: 5px;
+        padding: 40px 18px;
+      }
+      .Seo .slider-track img {
+        width: 200px;
+      }
+    .Seo a{
+        padding: 10px 30px;
+    }
+}
+@media screen and (max-width: 991px){
+    .Seo .gap-md-1{
+        border-radius: 5px;
+        padding: 5px 5px;
+      }
+      .Seo .slider-track img {
+        width: 100px;
+      }
+
+}
+@media screen and (max-width: 768px){
+    .Seo .gap-md-5{
+        padding: 20px 10px;
+    }
+    .Seo a{
+        padding: 10px 30px;
+    }
+    .Seo .gap-md-1{
+        border-radius: 5px;
+        padding: 5px 5px;
+      }
+      .Seo .slider-track img {
+        width: 100px;
+      }
+      .Seo .w-50{
+        width: 29%;
+      }
+}
+@media screen and (max-width: 425px) {
+    .Seo{
+        padding-top: 50px;
+    }
+     .Seo .gap-md-1{
+        border-radius: 5px;
+        padding: 50px 30px;
+      }
+      .Seo .pt-0{
+        width: 100%;
+      }
+}
+/* <!-- ======== End 1.6. Seo Section ======== --> */
+/* <!-- ========  1.7. Plan Section ======== --> */
+@media screen and (max-width: 425px) {
+    .Plan{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .Plan .px-lg-4{
+        margin-top: 20px;
+    }
+}
+/* <!-- ======== End 1.7. Plan Section ======== --> */
+/* <!-- ========  1.8. Reviews Section ======== --> */
+@media screen and (max-width: 768px) {
+  .Reviews .align-items-start figure{
+     width: 25%;
+}  
+}
+@media screen and (max-width: 425px) {
+    .Reviews{
+        padding-top: 20px;
+    }
+    .Reviews .flex-sm-row .pt-0{
+  width: 100%;
+}
+  .Reviews .align-items-start figure{
+     width: 25%;
+}  
+.Reviews .p-5 {
+    margin-top: 20px;
+}
+.Reviews .flex-sm-row .mt-md-5 {
+    width: 100% !important;
+}
+}
+
+/* <!-- ======== End 1.8. Reviews Section ======== --> */
+/* <!-- ========1.9. Blogs Section ======== --> */
+/* @media screen and (max-width: 1024px) {
+    .Blogs .flex-sm-row img{
+       width: 205px;
+    }  
+}
+@media screen and (max-width: 768px) {
+    .Blogs .flex-sm-row img{
+       width: 170px;
+    }  
+} */
+ @media screen and (max-width: 425px) {
+    .Blogs{
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+ }
+/* <!-- ======== End 1.9. Blogs Section ======== --> */
+/* <!-- ========1.10. Blogs Section ======== --> */
+@media screen and (max-width: 425px) {
+    .Your_project{
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+  .Your_project p{
+  width: 72%;
+}
+.Your_project .p-5{
+  background-color: rgb(223,53,66);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.Your_project .p-5 i{
+  font-size: 40px;
+    color: #FFF6DF;
+    transform: rotate(320deg);
+}
+}
+/* <!-- ======== End 1.10. Blogs Section ======== --> */
+/* <!-- ========1.11. Footer Section ======== --> */
+@media only screen and (max-width: 1200px) {
+  footer .hover2 {
+    width: 100%;
+  }
+  footer .form-control {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 767px) {
+  footer .flex-md-row {
+    flex-direction: column;
+  }
+}
+/* <!-- ========End 1.11. Footer Section ======== --> */
+/* <!-- ========1.12. Copy_right Section ======== --> */
+@media only screen and (max-width: 767px) {
+.Copy_right p{
+    width: 70%;
+}
+}
+/* <!-- ========End 1.12. Copy_right Section ======== --> */
